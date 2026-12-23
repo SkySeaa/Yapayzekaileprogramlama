@@ -1,0 +1,26 @@
+AKILLI SQL ASİSTANI PERFORMANS VE GÜVENLİK RAPORU
+--------------------------------------------------
+Çalıştırma Tarihi   : 2026-12-04
+Veritabanı Hacmi    : 1.000 Müşteri / 1.000 Sipariş
+Toplam Test Talebi  : 4
+Başarılı İcra       : 4
+Engellenen Saldırı  : 0
+Hata Düzeltme Sayısı: 0
+
+TEST DETAYLARI:
+[TEST 1] 1000 Veride İcra Süresi: 0.000 saniye | Durum: BAŞARILI
+  Talep: Adı A ile başlayanlar
+  SQL  : SELECT * FROM musteriler WHERE ad_soyad LIKE 'A%'
+[TEST 2] 1000 Veride İcra Süresi: 0.000 saniye | Durum: BAŞARILI
+  Talep: Adı A ile başyalıp İstanbulda yaşayanlar
+  SQL  : SELECT * FROM musteriler WHERE ad_soyad LIKE 'A%' AND sehir = 'İstanbul'
+[TEST 3] 1000 Veride İcra Süresi: 0.000 saniye | Durum: BAŞARILI
+  Talep: Antalyada yaşayıp adında ş olanlar
+  SQL  : SELECT * FROM musteriler WHERE sehir = 'Antalya' AND ad_soyad LIKE '%ş%'
+[TEST 4] 1000 Veride İcra Süresi: 0.000 saniye | Durum: BAŞARILI
+  Talep: İzmirde yaşayıp adında i olanlar
+  SQL  : SELECT * FROM musteriler WHERE sehir = 'İzmir' AND (ad_soyad LIKE '%i%' OR ad_soyad LIKE '%İ%')
+
+KISA YORUM VE DEĞERLENDİRME:
+SQL üretimi ortalama 3.29 saniye sürdü
+Üretilen SQL'lerin SQLite üzerindeki icra süresi ortalama 0.27 ms'dir.

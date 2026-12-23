@@ -1,0 +1,68 @@
+import os
+from google import genai
+from google.genai import types
+
+sema = """
+1. Musteriler Tablosu: musteri_id, ad_soyad, eposta, sehir
+2. Siparisler Tablosu: siparis_id, musteri_id, tutar, siparis_tarihi
+"""
+
+talep = """
+Son 30 günde 5000 TL üzeri alışveriş yapan İstanbul'daki
+müşterilerin adını, e-posta adresini ve toplam harcama tutarını getir.
+"""
+
+
+def main():
+  cizgi = "=" * 75
+  print(cizgi)
+  print("YAPAY ZEKA DESTEKLİ DOĞAL DİLDEN SQL ÜRETİCİ".center(75))
+  print(cizgi)
+  print()
+
+  print("[AŞAMA 1] VERİTABANI ŞEMASI VE KULLANICI TALEBİ ALINDI...")
+  print("[AŞAMA 2] SQL ÇEVİRİSİ İÇİN GEMİNİ'YE BAĞLANILIYOR...\n")
+
+  api_key = "AQ.Ab8RN6Ki4pnV8nVqoh7Uz42qchybwG6fMIcMD5T1CmL8H6PfIQ"
+  if not api_key:
+    raise ValueError(
+        "GEMINI_API_KEY ortam değişkeni bulunamadı. Lütfen önce API"
+        " anahtarını tanımlayın."
+    )
+
+  client = genai.Client(api_key=api_key)
+
+  prompt = f"""
+Aşağıdaki veritabanı şemasına ve kullanıcı talebine göre yalnızca geçerli bir SQL sorgusu üret.
+Açıklama veya markdown kod bloğu (```) ekleme, doğrudan SQL sorgusunu döndür.
+
+Veritabanı Şeması:
+{sema.strip()}
+
+Kullanıcı Talebi:
+{talep.strip()}
+"""
+
+  print("Gemini isteği gönderiliyor...")
+  response = client.models.generate_content(
+    model="gemini-3.5-flash-lite",
+    contents=prompt,
+    config=types.GenerateContentConfig(temperature=0.1),
+
+  )
+  print("Gemini yanıtı alındı!")
+
+  sql_sorgusu = response.text.strip()
+  if sql_sorgusu.startswith("```"):
+    lines = sql_sorgusu.splitlines()
+    sql_sorgusu = "\n".join(lines[1:-1]).strip()
+
+  print(cizgi)
+  print("ÜRETİLEN SQL SORGUSU".center(75))
+  print(cizgi)
+  print(sql_sorgusu)
+  print(cizgi)
+
+
+if __name__ == "__main__":
+  main()

@@ -1,0 +1,11 @@
+[
+    {
+        "urun_kodu": "URN-0001",
+        "urun_adi": "Evrensel Oyuncak Yedek Parçası",
+        "kategori": "Oyuncak & Hobi / Yedek Parça ve Aksesuarlar",
+        "seo_etiketleri": "oyuncak parçası, yedek parça, oyuncak tamiri, hobi malzemeleri, çocuk oyuncağı",
+        "satis_aciklamasi": "Kayıp veya kırılan parçalar yüzünden çocuğunuzun en sevdiği oyuncakları rafa kaldırmanıza artık gerek yok. Dayanıklı ve güvenli malzemeden üretilmiş bu parça, oyuncaklarınıza yeniden hayat vererek kesintisiz bir oyun deneyimi sunar.",
+        "fiyat": 100.0,
+        "stok": 30
+    }
+]

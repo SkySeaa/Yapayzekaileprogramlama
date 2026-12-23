@@ -1,0 +1,65 @@
+[
+    {
+        "urun_kodu": "URN-0001",
+        "urun_adi": "Maket Gemi",
+        "kategori": "Hobi ve Oyuncak",
+        "seo_etiketleri": "gemi maketi, ahşap gemi, dekoratif gemi, hobi ürünleri",
+        "satis_aciklamasi": "Detaylı işçiliğiyle dikkat çeken bu dekoratif maket gemi, evinize ve ofisinize deniz esintisi taşıyor. Sevdiklerinize unutulmaz ve şık bir hediye alternatifi sunan bu özel parça şimdi seni bekliyor.",
+        "fiyat": 5000.0,
+        "stok": 20
+    },
+    {
+        "urun_kodu": "URN-0002",
+        "urun_adi": "Klasik Ahşap Yelkenli Gemi Maketi",
+        "kategori": "Ev Dekorasyonu / Maket & Koleksiyon",
+        "seo_etiketleri": "gemi maketi, ahşap yelkenli, dekoratif gemi, koleksiyon gemi, denizcilik hediyelik",
+        "satis_aciklamasi": "Özenli el işçiliğiyle üretilmiş bu klasik ahşap gemi maketi, yaşam alanlarınıza ve ofisinize deniz esintisini taşıyacak benzersiz bir dekorasyon parçasıdır. Deniz tutkunları ve koleksiyonerler için hem estetik hem de kalıcı bir hediye seçeneğidir.",
+        "fiyat": 400.0,
+        "stok": 400
+    },
+    {
+        "urun_kodu": "URN-0003",
+        "urun_adi": "Endüstriyel Taşıma Tekerleği",
+        "kategori": "Hırdavat & Yapı Market",
+        "seo_etiketleri": "tekerlek, taşıma tekerleği, endüstriyel tekerlek, mobilya tekerleği",
+        "satis_aciklamasi": "Yüksek kaliteli malzemeden üretilen bu dayanıklı tekerlek, ağır yüklerinizi zahmetsizce taşımanızı sağlar. Sessiz ve pürüzsüz hareket kabiliyetiyle hem endüstriyel hem de ev kullanımında mükemmel performans sunar.",
+        "fiyat": 20.0,
+        "stok": 100
+    },
+    {
+        "urun_kodu": "URN-0004",
+        "urun_adi": "Cam Şişe",
+        "kategori": "Mutfak & Sofra",
+        "seo_etiketleri": "cam şişe, sağlıklı saklama, su şişesi, mutfak gereçleri",
+        "satis_aciklamasi": "Sağlıklı ve çevre dostu yapısıyla içeceklerinizi güvenle saklamanızı sağlar. Şık tasarımıyla mutfağınıza ve masanıza estetik bir dokunuş katar.",
+        "fiyat": 10.0,
+        "stok": 5
+    },
+    {
+        "urun_kodu": "URN-0005",
+        "urun_adi": "Akıllı Telefon",
+        "kategori": "Elektronik",
+        "seo_etiketleri": "akıllı telefon, cep telefonu, mobil cihaz, dokunmatik telefon",
+        "satis_aciklamasi": "Yüksek performanslı işlemcisi ve gelişmiş kamera özellikleri ile hayatınızı kolaylaştırır. Şık tasarımı ve uzun ömürlü bataryası sayesinde kesintisiz bir deneyim sunar.",
+        "fiyat": 300.0,
+        "stok": 2
+    },
+    {
+        "urun_kodu": "URN-0006",
+        "urun_adi": "Akıllı Telefon",
+        "kategori": "Elektronik > Telefon",
+        "seo_etiketleri": "akıllı telefon, cep telefonu, mobil cihaz",
+        "satis_aciklamasi": "Yüksek performanslı kamerası ve uzun pil ömrü ile günlük hayatınızı kolaylaştırır. Şık tasarımı ve akıllı özellikleriyle teknolojiyi cebinizde taşıyın.",
+        "fiyat": 3.0,
+        "stok": 2
+    },
+    {
+        "urun_kodu": "URN-0007",
+        "urun_adi": "Çelik Tencere",
+        "kategori": "Mutfak Gereçleri",
+        "seo_etiketleri": "tencere, çelik tencere, mutfak gereçleri, pişirme seti",
+        "satis_aciklamasi": "Dayanıklı paslanmaz çelik yapısı sayesinde yemeklerinizin ısısını eşit dağıtarak lezzeti artırır. Ergonomik tasarımı ve şık görünümüyle mutfağınızın vazgeçilmezi olmaya adaydır.",
+        "fiyat": 25.0,
+        "stok": 4
+    }
+]

@@ -1,0 +1,14 @@
+{
+  "file": "samples/sql_injection.py",
+  "finding_count": 1,
+  "findings": [
+    {
+      "type": "SQL Enjeksiyonu (SQL Injection)",
+      "severity": "Yüksek",
+      "evidence": "query = f\"SELECT id, username, role FROM users WHERE username = '{username}'\"",
+      "cause": "Kullanıcıdan alınan 'username' girdisi, parametreli sorgu (parameterized query) yerine doğrudan f-string formatlama yöntemiyle SQL ifadesine dahil edilmiştir.",
+      "impact": "Saldırganlar SQL sorgusunun yapısını değiştirerek yetkisiz veri erişimi sağlayabilir, kimlik doğrulama mekanizmalarını atlatabilir veya veritabanındaki verileri manipüle edebilir.",
+      "secure_code": "query = \"SELECT id, username, role FROM users WHERE username = ?\"\ncursor.execute(query, (username,))"
+    }
+  ]
+}
